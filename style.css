@@ -1,0 +1,74 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.bg {
+    background-image: url("assets/backvisuals.jpg");
+    height: 90vh;
+    position: relative;
+    background-size: max(1200px, 100vw);
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.bg .box {
+    height: 90vh;
+    width: 100%;
+    opacity: 0.60;
+    background-color: black;
+    position: absolute;
+    top: 0;
+}
+body{
+    background-color: black;
+}
+
+nav {
+    max-width: 85vw;
+    margin: auto;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav img {
+    color: red;
+    width: 150px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.text {
+    font-family: "Martel Sans", sans-serif;
+    color: white;
+    height: 80vh;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    gap: 23px;
+}
+
+.text> :first-child {
+    font-weight: bolder;
+    font-size: 50px;
+}
+
+.text> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+}
+
+.text> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+}
