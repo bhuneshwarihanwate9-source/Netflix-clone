@@ -72,3 +72,24 @@ nav button {
     font-weight: 400;
     font-size: 20px;
 }
+.btn{
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: white;
+}
+.btn-red{
+background-color: red;
+padding: 4px 24px;
+font-size: 20px;
+border-radius: 7px;
+}
+.btn-red-sm{
+background-color: red;
+padding: 4px 15px;
+}
+.bg input{
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: rgba(20, 20, 20, 0.7);
+}
